@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Edge</string>
+    <string name="edge_label">Edge</string>
+    <string name="edge_left">Left</string>
+    <string name="edge_right">Right</string>
+    <string name="edge_both">Both</string>
+    <string name="step_label">Swipe distance per step</string>
+    <string name="width_label">Edge strip width</string>
+    <string name="haptic_label">Haptic tick on each step</string>
+    <string name="auto_scroll_speed_label">Auto-scroll speed</string>
+    <string name="auto_scroll_interval_format">%1$d ms — lower is faster</string>
+    <string name="accent_label">Accent color</string>
+    <string name="start">Start</string>
+    <string name="stop">Stop</string>
+    <string name="settings">Settings</string>
+    <string name="done">Done</string>
+    <string name="grant_permission">Grant overlay access</string>
+    <string name="help">Each edge is split into top and bottom zones. Slide to change volume or brightness; double-tap a zone for its assigned action. Taps and horizontal back-swipes are ignored.</string>
+    <string name="accessibility_service_description">Lets Edge scroll the screen and run global actions for your edge gestures.</string>
+    <string name="channel_name">Edge</string>
+    <string name="notif_title">Edge active</string>
+    <string name="notif_text">Swipe or double-tap the screen edge</string>
+    <string name="notif_stop">Stop</string>
+
+    <string name="tab_accessibility">Accessibility</string>
+    <string name="tab_icons">Icons</string>
+    <string name="tab_widget">Widget</string>
+    <string name="widget_note">The weather glyph is decorative; it does not show real weather data.</string>
+
+    <string-array name="accent_names">
+        <item>Red</item>
+        <item>Sky</item>
+        <item>Lilac</item>
+        <item>Amber</item>
+        <item>Grey</item>
+    </string-array>
+
+    <string name="icons_tile_dark">Dark tile</string>
+    <string name="icons_tile_bare">Bare glyph</string>
+    <string name="icons_add">Add to home</string>
+    <string name="icons_hint">Tap an app, choose a glyph, then confirm the shortcut on your home screen.</string>
+    <string name="icons_loading">Loading apps…</string>
+    <string name="icons_unsupported">This launcher does not support pinned shortcuts</string>
+    <string name="icons_requested">Confirm the shortcut on your home screen</string>
+    <string name="icons_failed">Could not create the shortcut</string>
+
+    <string name="widget_clock_label">Clock</string>
+    <string name="widget_card_title">Clock widget</string>
+    <string name="widget_card_body">2 × 1 dot-matrix clock with a decorative weather glyph.</string>
+    <string name="widget_add">Add clock widget</string>
+    <string name="widget_unsupported">This launcher does not support widget pinning</string>
+    <string name="widget_requested">Confirm the widget on your home screen</string>
+    <string name="widget_icon_label">Weather icon</string>
+    <string name="weather_auto">Auto</string>
+    <string name="weather_sunny">Sunny</string>
+    <string name="weather_night">Night</string>
+    <string name="weather_thunder">Thunder</string>
+
+    <string name="zones_title">Zones</string>
+    <string name="zone_top_left">Top left</string>
+    <string name="zone_top_right">Top right</string>
+    <string name="zone_bottom_left">Bottom left</string>
+    <string name="zone_bottom_right">Bottom right</string>
+    <string name="zone_slide_format">Slide: %1$s</string>
+    <string name="zone_tap_format">Tap: %1$s</string>
+    <string name="slide_action_label">Slide action</string>
+    <string name="tap_action_label">Double tap action</string>
+    <string name="zone_dialog_save">Save</string>
+    <string name="panel_config">Configure panel</string>
+    <string name="panel_config_title">Panel buttons</string>
+    <string name="panel_empty">Configure panel buttons first</string>
+    <string name="panel_slot_format">Button %1$d</string>
+    <string name="accessibility_status_format">Accessibility: %1$s</string>
+    <string name="brightness_status_format">Brightness control: %1$s</string>
+    <string name="status_on">on</string>
+    <string name="status_off">off</string>
+    <string name="status_granted">granted</string>
+    <string name="status_missing">missing</string>
+    <string name="enable_accessibility">Enable accessibility</string>
+    <string name="grant_brightness">Grant brightness control</string>
+    <string name="accessibility_needed">Enable the Edge accessibility service first</string>
+    <string name="brightness_needed">Grant Edge the Modify system settings permission</string>
+    <string name="auto_scroll_on">Auto-scroll on</string>
+    <string name="auto_scroll_off">Auto-scroll off</string>
+
+    <string-array name="glyph_names">
+        <item>Phone</item>
+        <item>Message</item>
+        <item>Camera</item>
+        <item>Settings</item>
+        <item>Browser</item>
+        <item>Play</item>
+        <item>Mail</item>
+        <item>Photo</item>
+        <item>Music</item>
+        <item>Map</item>
+        <item>Calendar</item>
+        <item>Clock</item>
+        <item>Folder</item>
+    </string-array>
+</resources>
