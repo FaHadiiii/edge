@@ -77,7 +77,6 @@ app/src/main/
     drawable/  font/  layout/  values/  xml/
 design/                           source SVG marks and weather glyphs
 docs/ARCHITECTURE.md
-third_party/led-dot-matrix/       bundled font notice
 .github/workflows/android.yml     CI debug build
 ```
 
@@ -113,7 +112,7 @@ See [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) for the component map, gesture 
 
 ## Credits
 
-- **LED Dot-Matrix 400** — bundled for personal use; see [third_party/led-dot-matrix/README.txt](third_party/led-dot-matrix/README.txt). Swap the font in `app/src/main/res/font/` if you need a different license.
+- **LED Dot-Matrix 400** — bundled for personal use; swap the font in `app/src/main/res/font/` if you need a different license.
 - Dot mark and weather glyphs — source assets under [design/](design/).
 
 ## License
